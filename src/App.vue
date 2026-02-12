@@ -1,7 +1,9 @@
 <script setup></script>
 
 <template>
-  <h1 class="text-red-500">Hello world</h1>
+  <button class="btn btn-primary">
+    DaisyUI works 🚀
+  </button>
 </template>
 
 <style scoped></style>
